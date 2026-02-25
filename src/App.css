@@ -1,0 +1,217 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */
+/* App.css */
+/* App.css */
+
+/* This centers the "app" on a large screen like your MacBook */
+/* App.css */
+/* App.css */
+
+.mobile-container {
+  width: 100%;
+  max-width: 400px; /* This makes it look like a phone on your MacBook */
+  margin: 0 auto;   /* This centers the "phone" on your screen */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.header {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.bank-card {
+  display: flex;
+  justify-content: space-between; /* Pushes text left and arrow right */
+  align-items: center;
+  padding: 16px;
+  margin-bottom: 12px;
+  background: #1a1a1a;
+  border-radius: 12px;
+  border: 1px solid #333;
+}
+
+.bank-info {
+  display: flex;
+  flex-direction: column; /* Stacks Code over Name */
+  align-items: flex-start;
+  gap: 4px; /* Space between SBIN and State Bank... */
+}
+
+.bank-code {
+  font-weight: bold;
+  font-size: 16px;
+  color: #fff;
+}
+
+.bank-name {
+  font-size: 13px;
+  color: #888;
+}
+
+.chevron {
+  color: #444;
+  font-size: 20px;
+  font-weight: bold;
+}
+.back-button {
+  background: none;
+  border: none;
+  color: #2962ff;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.period-selector {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.period-selector button {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #888;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.period-selector button.active {
+  background: #2962ff;
+  color: white;
+  border-color: #2962ff;
+}
+
+.chart-container {
+  background: #111;
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.prediction-card {
+  background: rgba(255, 109, 0, 0.1);
+  border: 1px solid #ff6d00;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.trade-section {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 16px;
+  margin-top: 20px;
+  border: 1px solid #333;
+}
+
+.price-display {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #888;
+}
+
+.price-display strong {
+  color: #fff;
+  font-size: 18px;
+}
+
+.trade-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.qty-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+}
+
+.qty-input-wrapper input {
+  background: #000;
+  border: 1px solid #444;
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.trade-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.buy-btn, .sell-btn {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.buy-btn {
+  background: #00c853;
+  color: white;
+}
+
+.sell-btn {
+  background: #ff1744;
+  color: white;
+}
+
+.buy-btn:active, .sell-btn:active {
+  opacity: 0.8;
+  transform: scale(0.98);
+}
